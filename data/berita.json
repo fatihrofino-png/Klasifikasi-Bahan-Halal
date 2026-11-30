@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T03:31:05.771Z",
-  "updated_at_wib": "2026-11-29 10:30 WIB",
+  "updated_at": "2026-11-30T03:58:18.050Z",
+  "updated_at_wib": "2026-11-30 10:58 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Dari Gen Halal Championship, Kemendikdasmen Lirik Peluang Edukasi Halal Masuk Sekolah",
+      "url": "https://halalmui.org/gen-halal-championship-kemendikdasmen-edukasi-halal-sekolah/",
+      "date": "2026-11-30",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Gen Halal Championship 2026 membuka peluang kolaborasi LPPOM dan Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) untuk memperluas edukasi halal di lingkungan pendidikan. Salah satunya melalui pengembangan materi pembelajaran dan pelatihan guru agar budaya hidup halal d"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Jangkau 15 Provinsi, BRI bersama LPPOM Perkuat Akses Sertifikasi Halal UMKM",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Jurnal & Direktori Halal",
       "summary": ""
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Kosmetik Halal Bukan Sekadar Label, Ini yang Diburu Pasar Global",
-      "url": "https://halalmui.org/lppom-cosmoprof-asia-2026-kosmetik-halal-global/",
-      "date": "2026-11-19",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Di tengah tren kecantikan yang semakin mengutamakan transparansi bahan, keamanan, dan proses produksi yang bertanggung jawab, label halal mulai mendapat perhatian lebih luas. Tak hanya di negara mayoritas Muslim, konsep halal kini menjadi bagian dari percakapan industri kecantika"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
