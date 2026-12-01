@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T03:58:18.050Z",
-  "updated_at_wib": "2026-11-30 10:58 WIB",
+  "updated_at": "2026-12-01T11:32:15.396Z",
+  "updated_at_wib": "2026-12-01 18:32 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "WhatsApp Official LPPOM Kembali Dapat Diakses, Pelanggan Diminta Kirim Ulang Pesan",
+      "url": "https://halalmui.org/whatsapp-official-lppom-kembali-dapat-diakses-pelanggan-diminta-kirim-ulang-pesan/",
+      "date": "2026-12-01",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Layanan WhatsApp Official Customer Service LPPOM kini sudah dapat menerima dan membalas pesan kembali. Pelanggan yang mengirimkan pesan pada 25–28 November 2026 tetapi belum memperoleh respons diimbau untuk mengirimkan ulang pesannya. Bogor – LPPOM menginformasikan bahwa layanan "
+    },
     {
       "source": "LPPOM MUI",
       "title": "Dari Gen Halal Championship, Kemendikdasmen Lirik Peluang Edukasi Halal Masuk Sekolah",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Memasuki pasar Indonesia membutuhkan pemahaman regulasi sertifikasi halal. Melalui Frankfurt Halal Summit 2026, LPPOM membahas kesiapan produsen global dalam memenuhi persyaratan halal di Indonesia. Indonesia merupakan salah satu pasar potensial yang perlu diperhatikan produsen g"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Jurnal Halal No. 181/2026",
-      "url": "https://halalmui.org/jurnal-halal-no-181-2026/",
-      "date": "2026-11-19",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Jurnal & Direktori Halal",
-      "summary": ""
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
