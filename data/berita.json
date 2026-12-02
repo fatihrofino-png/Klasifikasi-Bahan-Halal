@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T11:32:15.396Z",
-  "updated_at_wib": "2026-12-01 18:32 WIB",
+  "updated_at": "2026-12-02T18:00:53.472Z",
+  "updated_at_wib": "2026-12-03 01:00 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Gandeng LPPOM, Maybank Syariah Fasilitasi Sertifikasi Halal 1.050 UMKM di 20 Provinsi",
+      "url": "https://halalmui.org/maybank-syariah-lppom-fasilitasi-sertifikasi-halal-umkm/",
+      "date": "2026-12-02",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Maybank Syariah menggandeng LPPOM untuk memfasilitasi sertifikasi halal bagi 1.050 UMKM di 20 provinsi melalui program Lighting Up 1,000 Halal Opportunities. Program ini juga menghadirkan pendampingan teknis dan literasi keuangan untuk memperkuat daya saing UMKM. BALI – Memperlua"
+    },
     {
       "source": "LPPOM MUI",
       "title": "WhatsApp Official LPPOM Kembali Dapat Diakses, Pelanggan Diminta Kirim Ulang Pesan",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Generasi muda menjadi bagian penting dari masa depan industri halal Indonesia. Melalui Gen Halal Championship 2026, BPJPH mengajak anak muda memperluas wawasan, mengasah kemampuan, dan mengambil peran dalam membangun ekosistem halal. Indonesia memiliki peluang besar untuk menjadi"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Dari Frankfurt ke Indonesia, LPPOM Bahas Sertifikasi Halal untuk Produsen Global",
-      "url": "https://halalmui.org/sertifikasi-halal-indonesia-produsen-global/",
-      "date": "2026-11-20",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Memasuki pasar Indonesia membutuhkan pemahaman regulasi sertifikasi halal. Melalui Frankfurt Halal Summit 2026, LPPOM membahas kesiapan produsen global dalam memenuhi persyaratan halal di Indonesia. Indonesia merupakan salah satu pasar potensial yang perlu diperhatikan produsen g"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
