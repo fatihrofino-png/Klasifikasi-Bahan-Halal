@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T18:00:53.472Z",
-  "updated_at_wib": "2026-12-03 01:00 WIB",
+  "updated_at": "2026-12-03T21:59:39.640Z",
+  "updated_at_wib": "2026-12-04 04:59 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Dari Sertifikasi ke Keberlanjutan, LPPOM Paparkan Praktik ESG di Türkiye",
+      "url": "https://halalmui.org/penerapan-esg-lppom-ekosistem-halal-berkelanjutan/",
+      "date": "2026-12-03",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Tidak hanya memastikan produk memenuhi ketentuan halal lewat sertifikasi halal BPJPH, LPPOM juga memperluas kontribusinya melalui penerapan prinsip Environmental, Social, and Governance (ESG). LPPOM mendorong perubahan sederhana untuk menciptakan dampak nyata bagi lingkungan, mas"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Gandeng LPPOM, Maybank Syariah Fasilitasi Sertifikasi Halal 1.050 UMKM di 20 Provinsi",
@@ -66,7 +76,7 @@
     {
       "source": "LPPOM MUI",
       "title": "Sudah Bersertifikat Halal, Mengapa Produk Belum Tentu Laku di Pasar?",
-      "url": "https://halalmui.org/daya-saing-produk-halal/",
+      "url": "https://halalmui.org/sudah-bersertifikat-halal-produk-belum-tentu-laku/",
       "date": "2026-11-26",
       "date_label": null,
       "date_exact": true,
@@ -81,7 +91,7 @@
       "date_label": null,
       "date_exact": true,
       "category": "Artikel & Berita Halal",
-      "summary": "Memastikan kosmetik benar-benar halal ternyata bukan sekadar memeriksa daftar komposisi pada kemasan. Ada banyak hal yang harus ditelusuri, mulai dari asal bahan baku, proses pengolahan, hingga fasilitas produksi. Dalam forum industri kecantikan internasional di Hong Kong, LPPOM "
+      "summary": "Memastikan kosmetik halal benar-benar halal ternyata bukan sekadar memeriksa daftar komposisi pada kemasan. Ada banyak hal yang harus ditelusuri, mulai dari asal bahan baku, proses pengolahan, hingga fasilitas produksi. Dalam forum industri kecantikan internasional di Hong Kong, "
     },
     {
       "source": "LPPOM MUI",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "LPPOM mengimbau pelaku usaha untuk tidak mudah percaya pada pesan permintaan konfirmasi pembayaran sertifikasi halal yang mengatasnamakan proses pendaftaran SIHALAL. Pastikan setiap informasi dan tagihan diverifikasi melalui kanal resmi sebelum melakukan pembayaran. Pelaku usaha "
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "BPJPH: Saatnya Generasi Muda Jadi Penggerak Industri Halal!",
-      "url": "https://halalmui.org/bpjph-generasi-muda-penggerak-industri-halal/",
-      "date": "2026-11-23",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Generasi muda menjadi bagian penting dari masa depan industri halal Indonesia. Melalui Gen Halal Championship 2026, BPJPH mengajak anak muda memperluas wawasan, mengasah kemampuan, dan mengambil peran dalam membangun ekosistem halal. Indonesia memiliki peluang besar untuk menjadi"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
