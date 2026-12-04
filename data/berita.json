@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T21:59:39.640Z",
-  "updated_at_wib": "2026-12-04 04:59 WIB",
+  "updated_at": "2026-12-04T11:27:05.616Z",
+  "updated_at_wib": "2026-12-04 18:26 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,26 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Temuan Daging Babi di SPPG, LPPOM Soroti Pentingnya Penelusuran Bahan Baku",
+      "url": "https://halalmui.org/temuan-daging-babi-sppg-penelusuran-bahan-baku/",
+      "date": "2026-12-04",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Temuan 90 kilogram daging yang terindikasi mengandung babi di SPPG Babakan 2, Cirebon, menjadi pengingat pentingnya penelusuran bahan baku pangan. Kejelasan asal-usul bahan, pengujian laboratorium, dan pengendalian proses menjadi bagian penting dalam memastikan pemenuhan persyara"
+    },
+    {
+      "source": "LPPOM MUI",
+      "title": "Bukan Sekadar Angka di Atas Kertas, Ini Kunci Memastikan Hasil Uji Laboratorium Bisa Dipercaya",
+      "url": "https://halalmui.org/kunci-memastikan-keandalan-pengujian-laboratorium/",
+      "date": "2026-12-04",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Keandalan hasil pengujian laboratorium memegang peranan vital dalam menjamin keamanan, mutu, serta kehalalan suatu produk sebelum beredar di masyarakat. Namun, angka yang tertera pada lembar laporan pengujian sering kali dianggap sebagai kebenaran mutlak tanpa meninjau proses pan"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Dari Sertifikasi ke Keberlanjutan, LPPOM Paparkan Praktik ESG di Türkiye",
@@ -92,26 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Memastikan kosmetik halal benar-benar halal ternyata bukan sekadar memeriksa daftar komposisi pada kemasan. Ada banyak hal yang harus ditelusuri, mulai dari asal bahan baku, proses pengolahan, hingga fasilitas produksi. Dalam forum industri kecantikan internasional di Hong Kong, "
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Dari Dapur, Muslimah Punya Peran Besar dalam Ekosistem Halal",
-      "url": "https://halalmui.org/peran-muslimah-dalam-ekosistem-halal/",
-      "date": "2026-11-24",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Kesadaran halal tidak hanya dibangun melalui regulasi dan sertifikasi, tetapi juga dari kebiasaan sederhana di rumah. Direktur Utama LPPOM, Muti Arintawati, mengajak Muslimah menjadi penggerak budaya sadar halal yang dimulai dari keluarga. JAKARTA — Memastikan makanan yang dikons"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Waspada Modus Penipuan Sertifikasi Halal, Pelaku Usaha Perlu Verifikasi Informasi Pembayaran",
-      "url": "https://halalmui.org/waspada-penipuan-sertifikasi-halal/",
-      "date": "2026-11-23",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "LPPOM mengimbau pelaku usaha untuk tidak mudah percaya pada pesan permintaan konfirmasi pembayaran sertifikasi halal yang mengatasnamakan proses pendaftaran SIHALAL. Pastikan setiap informasi dan tagihan diverifikasi melalui kanal resmi sebelum melakukan pembayaran. Pelaku usaha "
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
