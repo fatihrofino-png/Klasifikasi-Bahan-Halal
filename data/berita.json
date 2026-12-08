@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T04:02:07.026Z",
-  "updated_at_wib": "2026-12-07 11:02 WIB",
+  "updated_at": "2026-12-08T08:01:59.786Z",
+  "updated_at_wib": "2026-12-08 15:01 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,36 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Milad ke-30, LPPOM Jakarta Targetkan Transformasi Layanan Sertifikasi Halal pada 2027",
+      "url": "https://halalmui.org/milad-30-lppom-jakarta-transformasi-layanan-sertifikasi-halal/",
+      "date": "2026-12-08",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Memasuki usia 30 tahun, LPPOM Jakarta menargetkan transformasi layanan sertifikasi halal pada 2027 melalui percepatan pelayanan, penguatan kemitraan strategis, dan inovasi digital. Langkah ini menjadi komitmen LPPOM Jakarta untuk menghadirkan layanan sertifikasi halal yang semaki"
+    },
+    {
+      "source": "LPPOM MUI",
+      "title": "LPPOM Terima Kunjungan Akademisi Jerman, Bahas Regulasi Halal Indonesia",
+      "url": "https://halalmui.org/lppom-bahas-regulasi-halal-indonesia-akademisi-jerman/",
+      "date": "2026-12-08",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Memahami regulasi sertifikasi halal Indonesia menjadi hal penting bagi industri internasional yang ingin memasarkan produknya di Tanah Air. Melalui kunjungan akademisi Jerman, LPPOM memperkenalkan sistem pemeriksaan halal, kemampuan laboratorium, sekaligus membuka peluang kolabor"
+    },
+    {
+      "source": "LPPOM MUI",
+      "title": "Dari Berhari-hari ke Hitungan Jam, LPPOM Percepat Deteksi Patogen Pangan",
+      "url": "https://halalmui.org/deteksi-patogen-pangan-q-pcr/",
+      "date": "2026-12-07",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Pengujian mikrobiologi pangan kini dapat dilakukan lebih cepat melalui optimalisasi qPCR. Bersama BPMSPH dan teknologi QIAGEN, Laboratorium LPPOM MUI/HiTrust Verify mengembangkan alur pemeriksaan yang memberikan hasil kualitatif kurang dari 12 jam pada sejumlah matriks pangan. Pr"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Temuan Daging Babi di SPPG, LPPOM Soroti Pentingnya Penelusuran Bahan Baku",
@@ -82,36 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Sebanyak 150 UMKM dengan 1.669 produk mendapatkan fasilitasi sertifikasi halal melalui Program BRI Peduli TJSL 2026. Menjangkau 15 provinsi di Indonesia, kolaborasi BRI, BRI Research Institute, dan LPPOM ini menjadi upaya memperluas akses sertifikasi halal sekaligus memperkuat da"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Gangguan Sementara Layanan WhatsApp Customer Service",
-      "url": "https://halalmui.org/gangguan-sementara-layanan-whatsapp-customer-service/",
-      "date": "2026-11-26",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Sehubungan dengan pemeliharaan sistem oleh pihak penyedia layanan, WhatsApp Official LPPOM untuk sementara mengalami gangguan. Respons terhadap pesan dan permintaan informasi melalui WhatsApp dapat mengalami keterlambatan hingga layanan kembali normal. LPPOM LPPOM menginformasika"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Sudah Bersertifikat Halal, Mengapa Produk Belum Tentu Laku di Pasar?",
-      "url": "https://halalmui.org/sudah-bersertifikat-halal-produk-belum-tentu-laku/",
-      "date": "2026-11-26",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Sertifikat halal memang menjadi modal penting untuk membangun kepercayaan konsumen. Namun, agar mampu bersaing dan menembus pasar yang lebih luas, pelaku usaha juga harus memastikan mutu, keamanan, ketersediaan bahan baku, hingga kesiapan distribusi produknya. Memiliki sertifikat"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Kosmetik Halal Tak Cukup dari Label, Ini Tantangan di Baliknya",
-      "url": "https://halalmui.org/tantangan-kosmetik-halal-lppom/",
-      "date": "2026-11-25",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Memastikan kosmetik halal benar-benar halal ternyata bukan sekadar memeriksa daftar komposisi pada kemasan. Ada banyak hal yang harus ditelusuri, mulai dari asal bahan baku, proses pengolahan, hingga fasilitas produksi. Dalam forum industri kecantikan internasional di Hong Kong, "
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
