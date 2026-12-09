@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:01:59.786Z",
-  "updated_at_wib": "2026-12-08 15:01 WIB",
+  "updated_at": "2026-12-09T07:30:35.627Z",
+  "updated_at_wib": "2026-12-09 14:30 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -15,8 +15,28 @@
   "items": [
     {
       "source": "LPPOM MUI",
+      "title": "Riset LPPOM di Bangkok Ungkap Potensi Label Halal sebagai Strategi Brand Positioning",
+      "url": "https://halalmui.org/riset-lppom-bangkok-label-halal-brand-positioning/",
+      "date": "2026-12-09",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Label halal berpotensi menjadi bagian dari strategi pemasaran dan pembentukan merek. Riset LPPOM di IHSATEC 2026, Bangkok, menunjukkan bahwa label halal menjadi pertimbangan utama rumah tangga, sementara kepercayaan konsumen mendorong pelaku usaha mengajukan pemeriksaan halal. BA"
+    },
+    {
+      "source": "LPPOM MUI",
+      "title": "Bukan Sekadar Juara, Ini Misi Besar Gen Halal Championship",
+      "url": "https://halalmui.org/bukan-sekedar-gen-halal-championship-2026/",
+      "date": "2026-12-09",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Diikuti 4.525 peserta dari 33 provinsi, Gen Halal Championship 2026 menjadi langkah LPPOM untuk memperluas literasi halal, mengenalkan sains, dan membuka wawasan generasi muda tentang peluang industri halal Indonesia. JAKARTA – Siapa bilang belajar halal hanya soal mengenali baha"
+    },
+    {
+      "source": "LPPOM MUI",
       "title": "Milad ke-30, LPPOM Jakarta Targetkan Transformasi Layanan Sertifikasi Halal pada 2027",
-      "url": "https://halalmui.org/milad-30-lppom-jakarta-transformasi-layanan-sertifikasi-halal/",
+      "url": "https://halalmui.org/milad-ke-30-lppom-jakarta-layanan-sertifikasi-halal/",
       "date": "2026-12-08",
       "date_label": null,
       "date_exact": true,
@@ -92,26 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Layanan WhatsApp Official Customer Service LPPOM kini sudah dapat menerima dan membalas pesan kembali. Pelanggan yang mengirimkan pesan pada 25–28 November 2026 tetapi belum memperoleh respons diimbau untuk mengirimkan ulang pesannya. Bogor – LPPOM menginformasikan bahwa layanan "
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Dari Gen Halal Championship, Kemendikdasmen Lirik Peluang Edukasi Halal Masuk Sekolah",
-      "url": "https://halalmui.org/gen-halal-championship-kemendikdasmen-edukasi-halal-sekolah/",
-      "date": "2026-11-30",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Gen Halal Championship 2026 membuka peluang kolaborasi LPPOM dan Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) untuk memperluas edukasi halal di lingkungan pendidikan. Salah satunya melalui pengembangan materi pembelajaran dan pelatihan guru agar budaya hidup halal d"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Jangkau 15 Provinsi, BRI bersama LPPOM Perkuat Akses Sertifikasi Halal UMKM",
-      "url": "https://halalmui.org/bri-jangkau-sertifikasi-halal-15-provinsi-lppom/",
-      "date": "2026-11-27",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Sebanyak 150 UMKM dengan 1.669 produk mendapatkan fasilitasi sertifikasi halal melalui Program BRI Peduli TJSL 2026. Menjangkau 15 provinsi di Indonesia, kolaborasi BRI, BRI Research Institute, dan LPPOM ini menjadi upaya memperluas akses sertifikasi halal sekaligus memperkuat da"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
