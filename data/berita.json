@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T07:30:35.627Z",
-  "updated_at_wib": "2026-12-09 14:30 WIB",
+  "updated_at": "2026-12-10T11:07:19.751Z",
+  "updated_at_wib": "2026-12-10 18:07 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Koh Dennis: Jangan Cuma Kejar Viral, Pastikan Hidup Tetap Halal",
+      "url": "https://halalmui.org/koh-dennis-jangan-cuma-kejar-viral-pastikan-hidup-tetap-halal/",
+      "date": "2026-12-10",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Di tengah budaya viral dan dorongan untuk selalu mengikuti tren, generasi muda perlu punya pegangan agar tidak kehilangan arah. Koh Dennis Lim mengingatkan bahwa halal bukan sekadar urusan makanan dan minuman, melainkan prinsip yang semestinya hadir dalam pilihan, perilaku, hingg"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Riset LPPOM di Bangkok Ungkap Potensi Label Halal sebagai Strategi Brand Positioning",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Maybank Syariah menggandeng LPPOM untuk memfasilitasi sertifikasi halal bagi 1.050 UMKM di 20 provinsi melalui program Lighting Up 1,000 Halal Opportunities. Program ini juga menghadirkan pendampingan teknis dan literasi keuangan untuk memperkuat daya saing UMKM. BALI – Memperlua"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "WhatsApp Official LPPOM Kembali Dapat Diakses, Pelanggan Diminta Kirim Ulang Pesan",
-      "url": "https://halalmui.org/whatsapp-official-lppom-kembali-dapat-diakses-pelanggan-diminta-kirim-ulang-pesan/",
-      "date": "2026-12-01",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Layanan WhatsApp Official Customer Service LPPOM kini sudah dapat menerima dan membalas pesan kembali. Pelanggan yang mengirimkan pesan pada 25–28 November 2026 tetapi belum memperoleh respons diimbau untuk mengirimkan ulang pesannya. Bogor – LPPOM menginformasikan bahwa layanan "
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."

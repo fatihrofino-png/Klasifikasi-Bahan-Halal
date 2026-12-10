@@ -1,12 +1,21 @@
 {
-  "checked_at": "2026-12-09T07:30:31.513Z",
-  "checked_at_wib": "2026-12-09 14:30 WIB",
+  "checked_at": "2026-12-10T11:07:16.018Z",
+  "checked_at_wib": "2026-12-10 18:07 WIB",
   "total": 127,
   "added": 0,
   "removed": 0,
   "changed": 0,
   "changes": [],
   "history": [
+    {
+      "checked_at": "2026-12-10T11:07:16.018Z",
+      "checked_at_wib": "2026-12-10 18:07 WIB",
+      "total": 127,
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "changes": []
+    },
     {
       "checked_at": "2026-12-09T07:30:31.513Z",
       "checked_at_wib": "2026-12-09 14:30 WIB",
