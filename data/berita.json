@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T11:07:19.751Z",
-  "updated_at_wib": "2026-12-10 18:07 WIB",
+  "updated_at": "2026-12-11T11:56:04.588Z",
+  "updated_at_wib": "2026-12-11 18:55 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,26 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "LPPOM Halal Directory 2026",
+      "url": "https://halalmui.org/lppom-halal-directory-2026/",
+      "date": "2026-12-11",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Direktori Halal",
+      "summary": ""
+    },
+    {
+      "source": "LPPOM MUI",
+      "title": "Dari Meja Kerja, LPPOM Bangun Budaya Ramah Lingkungan",
+      "url": "https://halalmui.org/lppom-bangun-budaya-kerja-ramah-lingkungan/",
+      "date": "2026-12-11",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Melalui kampanye Small Action, Big Impact, LPPOM mendorong budaya kerja ramah lingkungan melalui kebiasaan sederhana, seperti hemat energi, memilah sampah, dan bersepeda ke kantor. Inisiatif ini diperkuat melalui kolaborasi dengan REKAM Nusantara untuk menghadirkan dampak nyata b"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Koh Dennis: Jangan Cuma Kejar Viral, Pastikan Hidup Tetap Halal",
@@ -92,26 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Keandalan hasil pengujian laboratorium memegang peranan vital dalam menjamin keamanan, mutu, serta kehalalan suatu produk sebelum beredar di masyarakat. Namun, angka yang tertera pada lembar laporan pengujian sering kali dianggap sebagai kebenaran mutlak tanpa meninjau proses pan"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Dari Sertifikasi ke Keberlanjutan, LPPOM Paparkan Praktik ESG di Türkiye",
-      "url": "https://halalmui.org/penerapan-esg-lppom-ekosistem-halal-berkelanjutan/",
-      "date": "2026-12-03",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Tidak hanya memastikan produk memenuhi ketentuan halal lewat sertifikasi halal BPJPH, LPPOM juga memperluas kontribusinya melalui penerapan prinsip Environmental, Social, and Governance (ESG). LPPOM mendorong perubahan sederhana untuk menciptakan dampak nyata bagi lingkungan, mas"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Gandeng LPPOM, Maybank Syariah Fasilitasi Sertifikasi Halal 1.050 UMKM di 20 Provinsi",
-      "url": "https://halalmui.org/maybank-syariah-lppom-fasilitasi-sertifikasi-halal-umkm/",
-      "date": "2026-12-02",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Maybank Syariah menggandeng LPPOM untuk memfasilitasi sertifikasi halal bagi 1.050 UMKM di 20 provinsi melalui program Lighting Up 1,000 Halal Opportunities. Program ini juga menghadirkan pendampingan teknis dan literasi keuangan untuk memperkuat daya saing UMKM. BALI – Memperlua"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
