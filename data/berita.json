@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T16:26:24.456Z",
-  "updated_at_wib": "2026-12-15 23:26 WIB",
+  "updated_at": "2026-12-16T10:05:44.581Z",
+  "updated_at_wib": "2026-12-16 17:05 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Jangan Hanya Membeli, Konsumen Bisa Dorong Produk Terjamin Halal",
+      "url": "https://halalmui.org/jangan-hanya-membeli-konsumen-dorong-produk-halal/",
+      "date": "2026-12-16",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Konsumen bukan sekadar pembeli. Melalui pilihan, pertanyaan, hingga keberanian meminta kejelasan informasi, masyarakat punya kekuatan untuk mendorong pelaku usaha lebih peduli terhadap kehalalan produk. Kesadaran inilah yang menjadi fondasi penting dalam membangun ekosistem halal"
+    },
     {
       "source": "LPPOM MUI",
       "title": "LPPOM Group Kembangkan Metode Kalibrasi Vacuum Oven, Perkuat Keandalan Pengukuran",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Memahami regulasi sertifikasi halal Indonesia menjadi hal penting bagi industri internasional yang ingin memasarkan produknya di Tanah Air. Melalui kunjungan akademisi Jerman, LPPOM memperkenalkan sistem pemeriksaan halal, kemampuan laboratorium, sekaligus membuka peluang kolabor"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Dari Berhari-hari ke Hitungan Jam, LPPOM Percepat Deteksi Patogen Pangan",
-      "url": "https://halalmui.org/deteksi-patogen-pangan-q-pcr/",
-      "date": "2026-12-07",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Pengujian mikrobiologi pangan kini dapat dilakukan lebih cepat melalui optimalisasi qPCR. Bersama BPMSPH dan teknologi QIAGEN, Laboratorium LPPOM MUI/HiTrust Verify mengembangkan alur pemeriksaan yang memberikan hasil kualitatif kurang dari 12 jam pada sejumlah matriks pangan. Pr"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
