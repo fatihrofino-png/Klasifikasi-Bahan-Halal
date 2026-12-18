@@ -1,12 +1,21 @@
 {
-  "checked_at": "2026-12-17T03:03:07.660Z",
-  "checked_at_wib": "2026-12-17 10:03 WIB",
+  "checked_at": "2026-12-18T01:57:34.663Z",
+  "checked_at_wib": "2026-12-18 08:57 WIB",
   "total": 127,
   "added": 0,
   "removed": 0,
   "changed": 0,
   "changes": [],
   "history": [
+    {
+      "checked_at": "2026-12-18T01:57:34.663Z",
+      "checked_at_wib": "2026-12-18 08:57 WIB",
+      "total": 127,
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "changes": []
+    },
     {
       "checked_at": "2026-12-17T03:03:07.660Z",
       "checked_at_wib": "2026-12-17 10:03 WIB",
@@ -1031,22 +1040,6 @@
       "removed": 0,
       "changed": 0,
       "changes": []
-    },
-    {
-      "checked_at": "2026-11-18T04:02:27.486Z",
-      "checked_at_wib": "2026-11-18 11:02 WIB",
-      "total": 127,
-      "added": 1,
-      "removed": 0,
-      "changed": 0,
-      "changes": [
-        {
-          "type": "added",
-          "no": 112,
-          "nama": "Shanghai Cangyou Inspection and Certification Co.Ltd.",
-          "detail": "Lembaga baru: Shanghai, China"
-        }
-      ]
     }
   ]
 }
