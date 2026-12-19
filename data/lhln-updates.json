@@ -1,12 +1,21 @@
 {
-  "checked_at": "2026-12-18T01:57:34.663Z",
-  "checked_at_wib": "2026-12-18 08:57 WIB",
+  "checked_at": "2026-12-19T01:55:17.992Z",
+  "checked_at_wib": "2026-12-19 08:55 WIB",
   "total": 127,
   "added": 0,
   "removed": 0,
   "changed": 0,
   "changes": [],
   "history": [
+    {
+      "checked_at": "2026-12-19T01:55:17.992Z",
+      "checked_at_wib": "2026-12-19 08:55 WIB",
+      "total": 127,
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "changes": []
+    },
     {
       "checked_at": "2026-12-18T01:57:34.663Z",
       "checked_at_wib": "2026-12-18 08:57 WIB",
@@ -1031,15 +1040,6 @@
           "detail": "lingkup: \"Food | Beverages | Drugs/Pharmaceuticals | Slaughtering services | Storage services\" → \"Food | Beverages | Drugs/Pharmaceuticals | Cosmetics | Chemical products | Consumer Goods | Slaughtering services | Storage services | Packaging services | Distribution services\""
         }
       ]
-    },
-    {
-      "checked_at": "2026-11-19T03:59:20.566Z",
-      "checked_at_wib": "2026-11-19 10:59 WIB",
-      "total": 127,
-      "added": 0,
-      "removed": 0,
-      "changed": 0,
-      "changes": []
     }
   ]
 }
