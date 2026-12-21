@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T01:42:30.724Z",
-  "updated_at_wib": "2026-12-20 08:42 WIB",
+  "updated_at": "2026-12-21T01:52:13.527Z",
+  "updated_at_wib": "2026-12-21 08:52 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Halal Saja Tak Cukup! LPPOM Kupas Tiga Kunci Masuk Pasar Indonesia",
+      "url": "https://halalmui.org/halal-outlook-2027-kunci-masuk-pasar-indonesia/",
+      "date": "2026-12-21",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Produk impor yang ingin memasuki Indonesia tak cukup hanya mengantongi sertifikat halal. Perusahaan juga perlu memenuhi izin edar BPOM dan ketentuan kepabeanan. Melalui Halal Outlook 2027, LPPOM menghadirkan tiga instansi untuk mengurai tahapan tersebut. Perkembangan industri hal"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Jangan Hanya Membeli, Konsumen Bisa Dorong Produk Terjamin Halal",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Memasuki usia 30 tahun, LPPOM Jakarta menargetkan transformasi layanan sertifikasi halal pada 2027 melalui percepatan pelayanan, penguatan kemitraan strategis, dan inovasi digital. Langkah ini menjadi komitmen LPPOM Jakarta untuk menghadirkan layanan sertifikasi halal yang semaki"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "LPPOM Terima Kunjungan Akademisi Jerman, Bahas Regulasi Halal Indonesia",
-      "url": "https://halalmui.org/lppom-bahas-regulasi-halal-indonesia-akademisi-jerman/",
-      "date": "2026-12-08",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Memahami regulasi sertifikasi halal Indonesia menjadi hal penting bagi industri internasional yang ingin memasarkan produknya di Tanah Air. Melalui kunjungan akademisi Jerman, LPPOM memperkenalkan sistem pemeriksaan halal, kemampuan laboratorium, sekaligus membuka peluang kolabor"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
