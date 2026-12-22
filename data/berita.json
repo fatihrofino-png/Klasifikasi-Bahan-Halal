@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T01:52:13.527Z",
-  "updated_at_wib": "2026-12-21 08:52 WIB",
+  "updated_at": "2026-12-22T03:42:31.441Z",
+  "updated_at_wib": "2026-12-22 10:42 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Laboratorium LPPOM MUI dan PPPOMN Bahas Penerapan SNI Pengujian Kosmetik",
+      "url": "https://halalmui.org/laboratorium-lppom-mui-kunjungan-pppomn-pengujian/",
+      "date": "2026-12-22",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Laboratorium LPPOM MUI menerima kunjungan PPPOMN untuk meninjau implementasi SNI pengujian kosmetik sekaligus memperkuat kolaborasi dalam pengembangan metode pengujian yang sesuai dengan kebutuhan industri dan standar yang berlaku. BOGOR — Laboratorium LPPOM MUI/ HiTrust Verify m"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Halal Saja Tak Cukup! LPPOM Kupas Tiga Kunci Masuk Pasar Indonesia",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Diikuti 4.525 peserta dari 33 provinsi, Gen Halal Championship 2026 menjadi langkah LPPOM untuk memperluas literasi halal, mengenalkan sains, dan membuka wawasan generasi muda tentang peluang industri halal Indonesia. JAKARTA – Siapa bilang belajar halal hanya soal mengenali baha"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Milad ke-30, LPPOM Jakarta Targetkan Transformasi Layanan Sertifikasi Halal pada 2027",
-      "url": "https://halalmui.org/milad-ke-30-lppom-jakarta-layanan-sertifikasi-halal/",
-      "date": "2026-12-08",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Memasuki usia 30 tahun, LPPOM Jakarta menargetkan transformasi layanan sertifikasi halal pada 2027 melalui percepatan pelayanan, penguatan kemitraan strategis, dan inovasi digital. Langkah ini menjadi komitmen LPPOM Jakarta untuk menghadirkan layanan sertifikasi halal yang semaki"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
