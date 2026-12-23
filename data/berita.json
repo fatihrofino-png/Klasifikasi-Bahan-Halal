@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T03:42:31.441Z",
-  "updated_at_wib": "2026-12-22 10:42 WIB",
+  "updated_at": "2026-12-23T03:07:54.357Z",
+  "updated_at_wib": "2026-12-23 10:07 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Tak Sekadar Label, Sertifikasi Halal Jadi Senjata UMKM Naik Kelas",
+      "url": "https://halalmui.org/sertifikasi-halal-jadi-senjata-umkm-naik-kelas/",
+      "date": "2026-12-23",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "LPPOM mendorong pelaku UMKM menjadikan sertifikasi halal sebagai strategi bisnis untuk membangun kepercayaan konsumen, meningkatkan daya saing produk, serta memperluas peluang pasar hingga tingkat global. TANGERANG – Sertifikasi halal bukan sekadar pemenuhan kewajiban regulasi, m"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Laboratorium LPPOM MUI dan PPPOMN Bahas Penerapan SNI Pengujian Kosmetik",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Label halal berpotensi menjadi bagian dari strategi pemasaran dan pembentukan merek. Riset LPPOM di IHSATEC 2026, Bangkok, menunjukkan bahwa label halal menjadi pertimbangan utama rumah tangga, sementara kepercayaan konsumen mendorong pelaku usaha mengajukan pemeriksaan halal. BA"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Bukan Sekadar Juara, Ini Misi Besar Gen Halal Championship",
-      "url": "https://halalmui.org/bukan-sekedar-gen-halal-championship-2026/",
-      "date": "2026-12-09",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Diikuti 4.525 peserta dari 33 provinsi, Gen Halal Championship 2026 menjadi langkah LPPOM untuk memperluas literasi halal, mengenalkan sains, dan membuka wawasan generasi muda tentang peluang industri halal Indonesia. JAKARTA – Siapa bilang belajar halal hanya soal mengenali baha"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
