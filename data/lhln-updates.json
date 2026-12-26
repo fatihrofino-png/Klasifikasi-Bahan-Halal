@@ -1,12 +1,21 @@
 {
-  "checked_at": "2026-12-25T02:54:40.643Z",
-  "checked_at_wib": "2026-12-25 09:54 WIB",
+  "checked_at": "2026-12-26T02:47:03.219Z",
+  "checked_at_wib": "2026-12-26 09:46 WIB",
   "total": 127,
   "added": 0,
   "removed": 0,
   "changed": 0,
   "changes": [],
   "history": [
+    {
+      "checked_at": "2026-12-26T02:47:03.219Z",
+      "checked_at_wib": "2026-12-26 09:46 WIB",
+      "total": 127,
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "changes": []
+    },
     {
       "checked_at": "2026-12-25T02:54:40.643Z",
       "checked_at_wib": "2026-12-25 09:54 WIB",
@@ -1024,15 +1033,6 @@
           "detail": "masa berlaku: \"2029-07-18\" → \"2029-07-18T00:00:00Z\""
         }
       ]
-    },
-    {
-      "checked_at": "2026-11-26T04:43:43.814Z",
-      "checked_at_wib": "2026-11-26 11:43 WIB",
-      "total": 127,
-      "added": 0,
-      "removed": 0,
-      "changed": 0,
-      "changes": []
     }
   ]
 }
