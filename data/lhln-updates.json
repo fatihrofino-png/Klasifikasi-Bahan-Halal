@@ -1,775 +1,1547 @@
 {
-  "checked_at": "2026-12-27T02:17:25.062Z",
-  "checked_at_wib": "2026-12-27 09:17 WIB",
-  "total": 0,
-  "added": 0,
-  "removed": 127,
+  "checked_at": "2026-12-28T02:41:56.927Z",
+  "checked_at_wib": "2026-12-28 09:41 WIB",
+  "total": 127,
+  "added": 127,
+  "removed": 0,
   "changed": 0,
   "changes": [
     {
-      "type": "removed",
+      "type": "added",
       "no": 1,
       "nama": "AL-BAQARA CERTIFICATION",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Xiamen, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 2,
       "nama": "Al-Waiz Certification and Training Services (Private) Limited",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Lahore Pakistan, Pakistan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 3,
       "nama": "American Halal Foundation (AHF)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Tampa, United States of America"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 4,
       "nama": "ANIC Halal Authority",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Chullora 2190, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 5,
       "nama": "ARA Halal Certification Services Center Inc.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Zhengzhou, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 6,
       "nama": "ASEGURAMIENTO HALAL, S.A. de C.V.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Mexico, Mexico"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 7,
       "nama": "Australia Halal Food Services (AHFS)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Queensland 4127, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 8,
       "nama": "Australian Halal Authority and Advisers",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Melbourne, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 9,
       "nama": "Australian Halal Development and Accreditation (AHDAA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: brisbane, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 10,
       "nama": "AUSTRALIAN INTERNATIONAL HALAL CERTIFICATION ORGANISATION PYT LTD",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Melbourne, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 11,
       "nama": "Belarusian Center for Standardization and Certification Halal LLC Halal (BelHalal)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Minsk, Belarus"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 12,
       "nama": "BIC HALAL KOREA",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: BUSAN, SOUTH KOREA, South Korea"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 13,
       "nama": "CDIAL HALAL AUTORIDADE DE CERTIFICACAO LTDA",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: São Bernardo do Campo, Brazil"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 14,
       "nama": "Centro Islámico de la República Argentina",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Buenos Aires, Argentina"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 15,
       "nama": "China Halal Certification Shanghai Co.,Ltd.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shanghai, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 16,
       "nama": "FAMBRAS CERTIFICACION HALAL SAS",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: BOGOTÁ DC, Kolombia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 17,
       "nama": "FAMBRAS Halal Certificação Ltda",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: São Paulo - SP, Brazil"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 18,
       "nama": "FUIN Halal Certification Center",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Fuqing, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 19,
       "nama": "GHC GLOBAL HALAL CERTIFICATION COMPANY LIMITED",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Ho Chi Minh City, Vietnam"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 20,
       "nama": "GIMDES (Association for the Inspection and Certification of Food and Supplies)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Istanbul, Turkey"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 21,
       "nama": "GL Halal Center (GL HAC)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Seoul, South Korea"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 22,
       "nama": "Global Australian Halal Certification",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Sydney, NSW 2200, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 23,
       "nama": "Global Halal Systems France",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Paris, France"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 24,
       "nama": "GLOBAL HALAL TRADE CENTRE (GHTC)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Brisbane, QLD, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 25,
       "nama": "Good Fortune Halal Certification Services (Qingdao) Co., Ltd.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Qingdao, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 26,
       "nama": "HAFSA HALAL CERTIFICATION SERVICES AND FOOD FOREIGN TRADE LIMITED COMPANY",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: ISTANBUL, Turkey"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 27,
       "nama": "Halal Assessment Council (Guarantee) Limited",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Colombo, Sri Lanka"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 28,
       "nama": "Halal Australia Pty Ltd",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Parramatta NSW 2150, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 29,
       "nama": "Halal Certification Agency (HCA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Hanoi, Vietnam"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 30,
       "nama": "Halal Certification Authority Australia (HCA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Sydney, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 31,
       "nama": "Halal Certification Center of Chile - CHILEHALAL",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Viña del Mar, Chile"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 32,
       "nama": "Halal Certification Europe (HCE)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Leicester, United Kingdom"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 33,
       "nama": "Halal Certification Organisation",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: West Midlands, United Kingdom"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 34,
       "nama": "Halal Certification Services (HCS)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Rheinfelden, Switzerland"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 35,
       "nama": "Halal Certification Services Chongqing (HCS)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Chongqing, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 36,
       "nama": "Halal Conformity Services(HCS)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Auckland, New Zealand"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 37,
       "nama": "HALAL CONSULTING, S.L.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Torremolinos, Malaga, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 38,
       "nama": "Halal Control GmbH",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Ruesselsheim, Germany"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 39,
       "nama": "Halal Correct France",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Lille, France"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 40,
       "nama": "Halal Correct Germany",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Oberhausen, Germany"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 41,
       "nama": "Halal Correct Spain",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: 03003, Alicante, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 42,
       "nama": "HALAL DEVELOPMENT INSTITUTE OF THE PHILIPPINES, INC.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Quezon City, Philippines"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 43,
       "nama": "Halal Feed and Food Inspection Authority (HFFIA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: The Hague, Netherlands"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 44,
       "nama": "Halal Food & Quality",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: VALENCIA, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 45,
       "nama": "HALAL FOOD AUTHORITY (HFA) LIMITED",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: London, United Kingdom"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 46,
       "nama": "Halal Food Council of Europe (HFCE) Belgium",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Brussels, Belgium"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 47,
       "nama": "Halal India Private Limited",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Chennai, India"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 48,
       "nama": "Halal Italia",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Milan / Vicenza, Italy"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 49,
       "nama": "Halal Madani Certification & Inspection Services (Shenzhen) Co.,Ltd",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shenzhen, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 50,
       "nama": "Halal Montréal Certification Authority Inc. (HMCA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Brossard, QC J4Y 0E3, Canada, Canada"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 51,
       "nama": "Halal Quailty Control (HQC) Germany GmbH",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Osnabrück, Germany"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 52,
       "nama": "Halal Quality Control (HQC) Austria",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Linz, Austria"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 53,
       "nama": "Halal Quality Control (HQC) Group Ireland",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Dublin, Ireland"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 54,
       "nama": "Halal Quality Control (HQC) Italia",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: ROMA, Italy"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 55,
       "nama": "Halal Quality Control [HQC] Group - Scandinavia",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Aarhus, Denmark"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 56,
       "nama": "Halal Quality Control Europe, S.L.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Madrid, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 57,
       "nama": "Halal Quality Control Group (HQC) France",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Paris, France"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 58,
       "nama": "Halal Quality Control Group [HQC] Belgium",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Antwerp, Belgium"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 59,
       "nama": "Halal Quality Control Netherlands",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Den Haag, Netherlands"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 60,
       "nama": "Halal Quality Control Poland",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Warsaw, Polandia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 61,
       "nama": "Halal Quality Control United Kingdom",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Redhill, United Kingdom"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 62,
       "nama": "HALAL SAFETY CERTIFICATION, S.L.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Murcia, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 63,
       "nama": "Halal Science and Certification Center",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Ben arouss, Tunisia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 64,
       "nama": "Halal Standard Committee of the Spiritual Board of Muslims of the Republic of Tatarstan",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Kazan, Russia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 65,
       "nama": "Halal Transactions, Inc. / Halal Transactions of Omaha (HTO)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Omaha, United States of America"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 66,
       "nama": "HFCE France",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Lille, France"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 67,
       "nama": "HFCE Halal Certification Espana, S.L",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Madrid, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 68,
       "nama": "HFCE Ireland",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Dublin, Ireland"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 69,
       "nama": "HFCE Italy",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Milan, Italy"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 70,
       "nama": "HFCE United Kingdom",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Isleworth, United Kingdom"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 71,
       "nama": "ICSC \"Halal\" LLC",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Moscow, Russia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 72,
       "nama": "IGMG-EHZ European Institute of Halal Certification",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Cologne, Germany"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 73,
       "nama": "Instituto Halal (Estandar Global de Certificación Halal, S.L.)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Córdoba, Spain"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 74,
       "nama": "Instituto halal de Portugal",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: quinta do anjo, Portugal"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 75,
       "nama": "International Halal Center GmbH - Germany",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Darmstadt, Germany"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 76,
       "nama": "International Halal Center SAS - France",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Paris, France"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 77,
       "nama": "International Halal Certification (Private) Ltd - Pakistan",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Karachi, Pakistan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 78,
       "nama": "International Halal Certification - UAE Dubai",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Dubai, United Arab Emirates"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 79,
       "nama": "Islamic Coordinating Council of Victoria",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Melbourne, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 80,
       "nama": "Islamic Da'wah Council of the Philippines",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Manila City, Philippines"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 81,
       "nama": "Islamic Food and Nutrition Council of America (IFANCA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Des Plaines, United States of America"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 82,
       "nama": "Islamic Food and Nutrition Council of Canada",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Mississauga, Canada"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 83,
       "nama": "Islamic Food Research Centre (Hong Kong) Co., Ltd.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shenzhen, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 84,
       "nama": "ISLAMIC FOUNDATION OF IRELAND",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: DUBLIN, Ireland"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 85,
       "nama": "Islamic Information Documentation and Certification (IIDC Austria)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Traun, Austria"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 86,
       "nama": "Islamic Services of America (ISA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Cedar Rapids, IOWA, United States of America"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 87,
       "nama": "Islamic Society of Washington Area (ISWA) Halal Certification Department",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Silver Spring, Maryland 20904, United States of America"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 88,
       "nama": "Jabatan Kemajuan Islam Malaysia (JAKIM)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Putrajaya, Malaysia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 89,
       "nama": "JAMIAT ULAMA-I-HIND HALAL TRUST (JUHHT) India",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: NEW DELHI, India"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 90,
       "nama": "JAPAN MUSLIM ASSOCIATION (JMA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Tokyo, Japan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 91,
       "nama": "JIT (Japan Islamic Trust)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Tokyo, Japan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 92,
       "nama": "JUHF Certification Pvt. Ltd.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Mumbai, India"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 93,
       "nama": "Korea Halal Authority (KHA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Daejeon, South Korea"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 94,
       "nama": "KOREA MUSLIM FEDERATION (KMF)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Seoul, South Korea"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 95,
       "nama": "Korea Testing Certification Institute",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Gunpo-City, South Korea"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 96,
       "nama": "Korea-Indonesia Integrated Halal Cooperation Center (KIIHCC)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Seoul, South Korea"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 97,
       "nama": "Majlis Ugama Islam Singapura (MUIS)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Singapore, Singapore"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 98,
       "nama": "Muslim Consumer Council of Canada",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: DELTA, Canada"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 99,
       "nama": "Muslim Professional Japan Association (MPJA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Tokyo, Japan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 100,
       "nama": "Muslim Religious Union in Poland (Muzulmanski Zwiazek Religijny w Rzeczypospolitej Polskiej)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Bialystok, Polandia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 101,
       "nama": "National Halal Accreditation Services Australia (NHASA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Dallas 3047, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 102,
       "nama": "National Halal Authority",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Coburg North VICTORIA 3058, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 103,
       "nama": "National Independent Halaal Trust",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Johannesburg, South Africa"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 104,
       "nama": "NEW ZEALAND ISLAMIC DEVELOPMENT TRUST (NZIDT) LIMITED",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Auckland 1051, New Zealand"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 105,
       "nama": "Nippon Asia Halal Association",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Chuo-ward, Japan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 106,
       "nama": "NPO Japan Halal Association (JHA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Osaka, Japan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 107,
       "nama": "Polish Institute of Halal (PIH) (Polski Instytut Halal)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Poznan, Polandia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 108,
       "nama": "Saudi Food and Drug Authority (SFDA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Riyadh, Saudi Arabia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 109,
       "nama": "Scandinavian Halal Certification AB",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: 195 44, Märsta, Sweden"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 110,
       "nama": "Shaanxi Shang Pin Yuan Halal Food & Restaurant Management Co.,Ltd(SSPY)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Xi'an, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 111,
       "nama": "SHANDONG HALAL CERTIFICATION SERVICE (SHC)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: JINAN, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 112,
       "nama": "Shanghai Cangyou Inspection and Certification Co.Ltd.",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shanghai, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 113,
       "nama": "Shanghai Global Halal Certification Service",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shanghai, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 114,
       "nama": "Shanghai Museling Testing and Certification Co., Ltd",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shanghai, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 115,
       "nama": "Shenzhen One Gate Halal Centre",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Shenzhen City, China"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 116,
       "nama": "SIILHALAL - Islamic Inspection Service",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Chapecó, Brazil"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 117,
       "nama": "South African National Halaal Authority (SANHA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Durban, South Africa"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 118,
       "nama": "SUPREME ISLAMIC COUNCIL OF HALAL MEAT IN AUSTRALIA INC. (SICHMA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Sydney, NSW, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 119,
       "nama": "Taiwan Halal Integrity Development Association (THIDA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Taipei, Taiwan"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 120,
       "nama": "The Central Islamic Council of Thailand (CICOT)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Bangkok, Thailand"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 121,
       "nama": "THE FEDERATION OF ISLAMIC ASSOCIATIONS OF NEW ZEALAND (FIANZ)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: WELLINGTON, New Zealand"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 122,
       "nama": "Total Quality Halal Correct Certification (TQHCC)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Leiden, Netherlands"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 123,
       "nama": "Uruguay Islamic Center (UIC)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Montevideo, Uruguay"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 124,
       "nama": "Western Australia Halal Authority",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Maddington, WA 6109, Australia"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 125,
       "nama": "WHAD ITALIA -italian halal certification center",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: verona, Italy"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 126,
       "nama": "World Halal Authority (WHA)",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: MILAN, Italy"
     },
     {
-      "type": "removed",
+      "type": "added",
       "no": 127,
       "nama": "World Halal Trust",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
+      "detail": "Lembaga baru: Vilnius, Lithuania"
     }
   ],
   "history": [
+    {
+      "checked_at": "2026-12-28T02:41:56.927Z",
+      "checked_at_wib": "2026-12-28 09:41 WIB",
+      "total": 127,
+      "added": 127,
+      "removed": 0,
+      "changed": 0,
+      "changes": [
+        {
+          "type": "added",
+          "no": 1,
+          "nama": "AL-BAQARA CERTIFICATION",
+          "detail": "Lembaga baru: Xiamen, China"
+        },
+        {
+          "type": "added",
+          "no": 2,
+          "nama": "Al-Waiz Certification and Training Services (Private) Limited",
+          "detail": "Lembaga baru: Lahore Pakistan, Pakistan"
+        },
+        {
+          "type": "added",
+          "no": 3,
+          "nama": "American Halal Foundation (AHF)",
+          "detail": "Lembaga baru: Tampa, United States of America"
+        },
+        {
+          "type": "added",
+          "no": 4,
+          "nama": "ANIC Halal Authority",
+          "detail": "Lembaga baru: Chullora 2190, Australia"
+        },
+        {
+          "type": "added",
+          "no": 5,
+          "nama": "ARA Halal Certification Services Center Inc.",
+          "detail": "Lembaga baru: Zhengzhou, China"
+        },
+        {
+          "type": "added",
+          "no": 6,
+          "nama": "ASEGURAMIENTO HALAL, S.A. de C.V.",
+          "detail": "Lembaga baru: Mexico, Mexico"
+        },
+        {
+          "type": "added",
+          "no": 7,
+          "nama": "Australia Halal Food Services (AHFS)",
+          "detail": "Lembaga baru: Queensland 4127, Australia"
+        },
+        {
+          "type": "added",
+          "no": 8,
+          "nama": "Australian Halal Authority and Advisers",
+          "detail": "Lembaga baru: Melbourne, Australia"
+        },
+        {
+          "type": "added",
+          "no": 9,
+          "nama": "Australian Halal Development and Accreditation (AHDAA)",
+          "detail": "Lembaga baru: brisbane, Australia"
+        },
+        {
+          "type": "added",
+          "no": 10,
+          "nama": "AUSTRALIAN INTERNATIONAL HALAL CERTIFICATION ORGANISATION PYT LTD",
+          "detail": "Lembaga baru: Melbourne, Australia"
+        },
+        {
+          "type": "added",
+          "no": 11,
+          "nama": "Belarusian Center for Standardization and Certification Halal LLC Halal (BelHalal)",
+          "detail": "Lembaga baru: Minsk, Belarus"
+        },
+        {
+          "type": "added",
+          "no": 12,
+          "nama": "BIC HALAL KOREA",
+          "detail": "Lembaga baru: BUSAN, SOUTH KOREA, South Korea"
+        },
+        {
+          "type": "added",
+          "no": 13,
+          "nama": "CDIAL HALAL AUTORIDADE DE CERTIFICACAO LTDA",
+          "detail": "Lembaga baru: São Bernardo do Campo, Brazil"
+        },
+        {
+          "type": "added",
+          "no": 14,
+          "nama": "Centro Islámico de la República Argentina",
+          "detail": "Lembaga baru: Buenos Aires, Argentina"
+        },
+        {
+          "type": "added",
+          "no": 15,
+          "nama": "China Halal Certification Shanghai Co.,Ltd.",
+          "detail": "Lembaga baru: Shanghai, China"
+        },
+        {
+          "type": "added",
+          "no": 16,
+          "nama": "FAMBRAS CERTIFICACION HALAL SAS",
+          "detail": "Lembaga baru: BOGOTÁ DC, Kolombia"
+        },
+        {
+          "type": "added",
+          "no": 17,
+          "nama": "FAMBRAS Halal Certificação Ltda",
+          "detail": "Lembaga baru: São Paulo - SP, Brazil"
+        },
+        {
+          "type": "added",
+          "no": 18,
+          "nama": "FUIN Halal Certification Center",
+          "detail": "Lembaga baru: Fuqing, China"
+        },
+        {
+          "type": "added",
+          "no": 19,
+          "nama": "GHC GLOBAL HALAL CERTIFICATION COMPANY LIMITED",
+          "detail": "Lembaga baru: Ho Chi Minh City, Vietnam"
+        },
+        {
+          "type": "added",
+          "no": 20,
+          "nama": "GIMDES (Association for the Inspection and Certification of Food and Supplies)",
+          "detail": "Lembaga baru: Istanbul, Turkey"
+        },
+        {
+          "type": "added",
+          "no": 21,
+          "nama": "GL Halal Center (GL HAC)",
+          "detail": "Lembaga baru: Seoul, South Korea"
+        },
+        {
+          "type": "added",
+          "no": 22,
+          "nama": "Global Australian Halal Certification",
+          "detail": "Lembaga baru: Sydney, NSW 2200, Australia"
+        },
+        {
+          "type": "added",
+          "no": 23,
+          "nama": "Global Halal Systems France",
+          "detail": "Lembaga baru: Paris, France"
+        },
+        {
+          "type": "added",
+          "no": 24,
+          "nama": "GLOBAL HALAL TRADE CENTRE (GHTC)",
+          "detail": "Lembaga baru: Brisbane, QLD, Australia"
+        },
+        {
+          "type": "added",
+          "no": 25,
+          "nama": "Good Fortune Halal Certification Services (Qingdao) Co., Ltd.",
+          "detail": "Lembaga baru: Qingdao, China"
+        },
+        {
+          "type": "added",
+          "no": 26,
+          "nama": "HAFSA HALAL CERTIFICATION SERVICES AND FOOD FOREIGN TRADE LIMITED COMPANY",
+          "detail": "Lembaga baru: ISTANBUL, Turkey"
+        },
+        {
+          "type": "added",
+          "no": 27,
+          "nama": "Halal Assessment Council (Guarantee) Limited",
+          "detail": "Lembaga baru: Colombo, Sri Lanka"
+        },
+        {
+          "type": "added",
+          "no": 28,
+          "nama": "Halal Australia Pty Ltd",
+          "detail": "Lembaga baru: Parramatta NSW 2150, Australia"
+        },
+        {
+          "type": "added",
+          "no": 29,
+          "nama": "Halal Certification Agency (HCA)",
+          "detail": "Lembaga baru: Hanoi, Vietnam"
+        },
+        {
+          "type": "added",
+          "no": 30,
+          "nama": "Halal Certification Authority Australia (HCA)",
+          "detail": "Lembaga baru: Sydney, Australia"
+        },
+        {
+          "type": "added",
+          "no": 31,
+          "nama": "Halal Certification Center of Chile - CHILEHALAL",
+          "detail": "Lembaga baru: Viña del Mar, Chile"
+        },
+        {
+          "type": "added",
+          "no": 32,
+          "nama": "Halal Certification Europe (HCE)",
+          "detail": "Lembaga baru: Leicester, United Kingdom"
+        },
+        {
+          "type": "added",
+          "no": 33,
+          "nama": "Halal Certification Organisation",
+          "detail": "Lembaga baru: West Midlands, United Kingdom"
+        },
+        {
+          "type": "added",
+          "no": 34,
+          "nama": "Halal Certification Services (HCS)",
+          "detail": "Lembaga baru: Rheinfelden, Switzerland"
+        },
+        {
+          "type": "added",
+          "no": 35,
+          "nama": "Halal Certification Services Chongqing (HCS)",
+          "detail": "Lembaga baru: Chongqing, China"
+        },
+        {
+          "type": "added",
+          "no": 36,
+          "nama": "Halal Conformity Services(HCS)",
+          "detail": "Lembaga baru: Auckland, New Zealand"
+        },
+        {
+          "type": "added",
+          "no": 37,
+          "nama": "HALAL CONSULTING, S.L.",
+          "detail": "Lembaga baru: Torremolinos, Malaga, Spain"
+        },
+        {
+          "type": "added",
+          "no": 38,
+          "nama": "Halal Control GmbH",
+          "detail": "Lembaga baru: Ruesselsheim, Germany"
+        },
+        {
+          "type": "added",
+          "no": 39,
+          "nama": "Halal Correct France",
+          "detail": "Lembaga baru: Lille, France"
+        },
+        {
+          "type": "added",
+          "no": 40,
+          "nama": "Halal Correct Germany",
+          "detail": "Lembaga baru: Oberhausen, Germany"
+        },
+        {
+          "type": "added",
+          "no": 41,
+          "nama": "Halal Correct Spain",
+          "detail": "Lembaga baru: 03003, Alicante, Spain"
+        },
+        {
+          "type": "added",
+          "no": 42,
+          "nama": "HALAL DEVELOPMENT INSTITUTE OF THE PHILIPPINES, INC.",
+          "detail": "Lembaga baru: Quezon City, Philippines"
+        },
+        {
+          "type": "added",
+          "no": 43,
+          "nama": "Halal Feed and Food Inspection Authority (HFFIA)",
+          "detail": "Lembaga baru: The Hague, Netherlands"
+        },
+        {
+          "type": "added",
+          "no": 44,
+          "nama": "Halal Food & Quality",
+          "detail": "Lembaga baru: VALENCIA, Spain"
+        },
+        {
+          "type": "added",
+          "no": 45,
+          "nama": "HALAL FOOD AUTHORITY (HFA) LIMITED",
+          "detail": "Lembaga baru: London, United Kingdom"
+        },
+        {
+          "type": "added",
+          "no": 46,
+          "nama": "Halal Food Council of Europe (HFCE) Belgium",
+          "detail": "Lembaga baru: Brussels, Belgium"
+        },
+        {
+          "type": "added",
+          "no": 47,
+          "nama": "Halal India Private Limited",
+          "detail": "Lembaga baru: Chennai, India"
+        },
+        {
+          "type": "added",
+          "no": 48,
+          "nama": "Halal Italia",
+          "detail": "Lembaga baru: Milan / Vicenza, Italy"
+        },
+        {
+          "type": "added",
+          "no": 49,
+          "nama": "Halal Madani Certification & Inspection Services (Shenzhen) Co.,Ltd",
+          "detail": "Lembaga baru: Shenzhen, China"
+        },
+        {
+          "type": "added",
+          "no": 50,
+          "nama": "Halal Montréal Certification Authority Inc. (HMCA)",
+          "detail": "Lembaga baru: Brossard, QC J4Y 0E3, Canada, Canada"
+        },
+        {
+          "type": "added",
+          "no": 51,
+          "nama": "Halal Quailty Control (HQC) Germany GmbH",
+          "detail": "Lembaga baru: Osnabrück, Germany"
+        },
+        {
+          "type": "added",
+          "no": 52,
+          "nama": "Halal Quality Control (HQC) Austria",
+          "detail": "Lembaga baru: Linz, Austria"
+        },
+        {
+          "type": "added",
+          "no": 53,
+          "nama": "Halal Quality Control (HQC) Group Ireland",
+          "detail": "Lembaga baru: Dublin, Ireland"
+        },
+        {
+          "type": "added",
+          "no": 54,
+          "nama": "Halal Quality Control (HQC) Italia",
+          "detail": "Lembaga baru: ROMA, Italy"
+        },
+        {
+          "type": "added",
+          "no": 55,
+          "nama": "Halal Quality Control [HQC] Group - Scandinavia",
+          "detail": "Lembaga baru: Aarhus, Denmark"
+        },
+        {
+          "type": "added",
+          "no": 56,
+          "nama": "Halal Quality Control Europe, S.L.",
+          "detail": "Lembaga baru: Madrid, Spain"
+        },
+        {
+          "type": "added",
+          "no": 57,
+          "nama": "Halal Quality Control Group (HQC) France",
+          "detail": "Lembaga baru: Paris, France"
+        },
+        {
+          "type": "added",
+          "no": 58,
+          "nama": "Halal Quality Control Group [HQC] Belgium",
+          "detail": "Lembaga baru: Antwerp, Belgium"
+        },
+        {
+          "type": "added",
+          "no": 59,
+          "nama": "Halal Quality Control Netherlands",
+          "detail": "Lembaga baru: Den Haag, Netherlands"
+        },
+        {
+          "type": "added",
+          "no": 60,
+          "nama": "Halal Quality Control Poland",
+          "detail": "Lembaga baru: Warsaw, Polandia"
+        },
+        {
+          "type": "added",
+          "no": 61,
+          "nama": "Halal Quality Control United Kingdom",
+          "detail": "Lembaga baru: Redhill, United Kingdom"
+        },
+        {
+          "type": "added",
+          "no": 62,
+          "nama": "HALAL SAFETY CERTIFICATION, S.L.",
+          "detail": "Lembaga baru: Murcia, Spain"
+        },
+        {
+          "type": "added",
+          "no": 63,
+          "nama": "Halal Science and Certification Center",
+          "detail": "Lembaga baru: Ben arouss, Tunisia"
+        },
+        {
+          "type": "added",
+          "no": 64,
+          "nama": "Halal Standard Committee of the Spiritual Board of Muslims of the Republic of Tatarstan",
+          "detail": "Lembaga baru: Kazan, Russia"
+        },
+        {
+          "type": "added",
+          "no": 65,
+          "nama": "Halal Transactions, Inc. / Halal Transactions of Omaha (HTO)",
+          "detail": "Lembaga baru: Omaha, United States of America"
+        },
+        {
+          "type": "added",
+          "no": 66,
+          "nama": "HFCE France",
+          "detail": "Lembaga baru: Lille, France"
+        },
+        {
+          "type": "added",
+          "no": 67,
+          "nama": "HFCE Halal Certification Espana, S.L",
+          "detail": "Lembaga baru: Madrid, Spain"
+        },
+        {
+          "type": "added",
+          "no": 68,
+          "nama": "HFCE Ireland",
+          "detail": "Lembaga baru: Dublin, Ireland"
+        },
+        {
+          "type": "added",
+          "no": 69,
+          "nama": "HFCE Italy",
+          "detail": "Lembaga baru: Milan, Italy"
+        },
+        {
+          "type": "added",
+          "no": 70,
+          "nama": "HFCE United Kingdom",
+          "detail": "Lembaga baru: Isleworth, United Kingdom"
+        },
+        {
+          "type": "added",
+          "no": 71,
+          "nama": "ICSC \"Halal\" LLC",
+          "detail": "Lembaga baru: Moscow, Russia"
+        },
+        {
+          "type": "added",
+          "no": 72,
+          "nama": "IGMG-EHZ European Institute of Halal Certification",
+          "detail": "Lembaga baru: Cologne, Germany"
+        },
+        {
+          "type": "added",
+          "no": 73,
+          "nama": "Instituto Halal (Estandar Global de Certificación Halal, S.L.)",
+          "detail": "Lembaga baru: Córdoba, Spain"
+        },
+        {
+          "type": "added",
+          "no": 74,
+          "nama": "Instituto halal de Portugal",
+          "detail": "Lembaga baru: quinta do anjo, Portugal"
+        },
+        {
+          "type": "added",
+          "no": 75,
+          "nama": "International Halal Center GmbH - Germany",
+          "detail": "Lembaga baru: Darmstadt, Germany"
+        },
+        {
+          "type": "added",
+          "no": 76,
+          "nama": "International Halal Center SAS - France",
+          "detail": "Lembaga baru: Paris, France"
+        },
+        {
+          "type": "added",
+          "no": 77,
+          "nama": "International Halal Certification (Private) Ltd - Pakistan",
+          "detail": "Lembaga baru: Karachi, Pakistan"
+        },
+        {
+          "type": "added",
+          "no": 78,
+          "nama": "International Halal Certification - UAE Dubai",
+          "detail": "Lembaga baru: Dubai, United Arab Emirates"
+        },
+        {
+          "type": "added",
+          "no": 79,
+          "nama": "Islamic Coordinating Council of Victoria",
+          "detail": "Lembaga baru: Melbourne, Australia"
+        },
+        {
+          "type": "added",
+          "no": 80,
+          "nama": "Islamic Da'wah Council of the Philippines",
+          "detail": "Lembaga baru: Manila City, Philippines"
+        },
+        {
+          "type": "added",
+          "no": 81,
+          "nama": "Islamic Food and Nutrition Council of America (IFANCA)",
+          "detail": "Lembaga baru: Des Plaines, United States of America"
+        },
+        {
+          "type": "added",
+          "no": 82,
+          "nama": "Islamic Food and Nutrition Council of Canada",
+          "detail": "Lembaga baru: Mississauga, Canada"
+        },
+        {
+          "type": "added",
+          "no": 83,
+          "nama": "Islamic Food Research Centre (Hong Kong) Co., Ltd.",
+          "detail": "Lembaga baru: Shenzhen, China"
+        },
+        {
+          "type": "added",
+          "no": 84,
+          "nama": "ISLAMIC FOUNDATION OF IRELAND",
+          "detail": "Lembaga baru: DUBLIN, Ireland"
+        },
+        {
+          "type": "added",
+          "no": 85,
+          "nama": "Islamic Information Documentation and Certification (IIDC Austria)",
+          "detail": "Lembaga baru: Traun, Austria"
+        },
+        {
+          "type": "added",
+          "no": 86,
+          "nama": "Islamic Services of America (ISA)",
+          "detail": "Lembaga baru: Cedar Rapids, IOWA, United States of America"
+        },
+        {
+          "type": "added",
+          "no": 87,
+          "nama": "Islamic Society of Washington Area (ISWA) Halal Certification Department",
+          "detail": "Lembaga baru: Silver Spring, Maryland 20904, United States of America"
+        },
+        {
+          "type": "added",
+          "no": 88,
+          "nama": "Jabatan Kemajuan Islam Malaysia (JAKIM)",
+          "detail": "Lembaga baru: Putrajaya, Malaysia"
+        },
+        {
+          "type": "added",
+          "no": 89,
+          "nama": "JAMIAT ULAMA-I-HIND HALAL TRUST (JUHHT) India",
+          "detail": "Lembaga baru: NEW DELHI, India"
+        },
+        {
+          "type": "added",
+          "no": 90,
+          "nama": "JAPAN MUSLIM ASSOCIATION (JMA)",
+          "detail": "Lembaga baru: Tokyo, Japan"
+        },
+        {
+          "type": "added",
+          "no": 91,
+          "nama": "JIT (Japan Islamic Trust)",
+          "detail": "Lembaga baru: Tokyo, Japan"
+        },
+        {
+          "type": "added",
+          "no": 92,
+          "nama": "JUHF Certification Pvt. Ltd.",
+          "detail": "Lembaga baru: Mumbai, India"
+        },
+        {
+          "type": "added",
+          "no": 93,
+          "nama": "Korea Halal Authority (KHA)",
+          "detail": "Lembaga baru: Daejeon, South Korea"
+        },
+        {
+          "type": "added",
+          "no": 94,
+          "nama": "KOREA MUSLIM FEDERATION (KMF)",
+          "detail": "Lembaga baru: Seoul, South Korea"
+        },
+        {
+          "type": "added",
+          "no": 95,
+          "nama": "Korea Testing Certification Institute",
+          "detail": "Lembaga baru: Gunpo-City, South Korea"
+        },
+        {
+          "type": "added",
+          "no": 96,
+          "nama": "Korea-Indonesia Integrated Halal Cooperation Center (KIIHCC)",
+          "detail": "Lembaga baru: Seoul, South Korea"
+        },
+        {
+          "type": "added",
+          "no": 97,
+          "nama": "Majlis Ugama Islam Singapura (MUIS)",
+          "detail": "Lembaga baru: Singapore, Singapore"
+        },
+        {
+          "type": "added",
+          "no": 98,
+          "nama": "Muslim Consumer Council of Canada",
+          "detail": "Lembaga baru: DELTA, Canada"
+        },
+        {
+          "type": "added",
+          "no": 99,
+          "nama": "Muslim Professional Japan Association (MPJA)",
+          "detail": "Lembaga baru: Tokyo, Japan"
+        },
+        {
+          "type": "added",
+          "no": 100,
+          "nama": "Muslim Religious Union in Poland (Muzulmanski Zwiazek Religijny w Rzeczypospolitej Polskiej)",
+          "detail": "Lembaga baru: Bialystok, Polandia"
+        },
+        {
+          "type": "added",
+          "no": 101,
+          "nama": "National Halal Accreditation Services Australia (NHASA)",
+          "detail": "Lembaga baru: Dallas 3047, Australia"
+        },
+        {
+          "type": "added",
+          "no": 102,
+          "nama": "National Halal Authority",
+          "detail": "Lembaga baru: Coburg North VICTORIA 3058, Australia"
+        },
+        {
+          "type": "added",
+          "no": 103,
+          "nama": "National Independent Halaal Trust",
+          "detail": "Lembaga baru: Johannesburg, South Africa"
+        },
+        {
+          "type": "added",
+          "no": 104,
+          "nama": "NEW ZEALAND ISLAMIC DEVELOPMENT TRUST (NZIDT) LIMITED",
+          "detail": "Lembaga baru: Auckland 1051, New Zealand"
+        },
+        {
+          "type": "added",
+          "no": 105,
+          "nama": "Nippon Asia Halal Association",
+          "detail": "Lembaga baru: Chuo-ward, Japan"
+        },
+        {
+          "type": "added",
+          "no": 106,
+          "nama": "NPO Japan Halal Association (JHA)",
+          "detail": "Lembaga baru: Osaka, Japan"
+        },
+        {
+          "type": "added",
+          "no": 107,
+          "nama": "Polish Institute of Halal (PIH) (Polski Instytut Halal)",
+          "detail": "Lembaga baru: Poznan, Polandia"
+        },
+        {
+          "type": "added",
+          "no": 108,
+          "nama": "Saudi Food and Drug Authority (SFDA)",
+          "detail": "Lembaga baru: Riyadh, Saudi Arabia"
+        },
+        {
+          "type": "added",
+          "no": 109,
+          "nama": "Scandinavian Halal Certification AB",
+          "detail": "Lembaga baru: 195 44, Märsta, Sweden"
+        },
+        {
+          "type": "added",
+          "no": 110,
+          "nama": "Shaanxi Shang Pin Yuan Halal Food & Restaurant Management Co.,Ltd(SSPY)",
+          "detail": "Lembaga baru: Xi'an, China"
+        },
+        {
+          "type": "added",
+          "no": 111,
+          "nama": "SHANDONG HALAL CERTIFICATION SERVICE (SHC)",
+          "detail": "Lembaga baru: JINAN, China"
+        },
+        {
+          "type": "added",
+          "no": 112,
+          "nama": "Shanghai Cangyou Inspection and Certification Co.Ltd.",
+          "detail": "Lembaga baru: Shanghai, China"
+        },
+        {
+          "type": "added",
+          "no": 113,
+          "nama": "Shanghai Global Halal Certification Service",
+          "detail": "Lembaga baru: Shanghai, China"
+        },
+        {
+          "type": "added",
+          "no": 114,
+          "nama": "Shanghai Museling Testing and Certification Co., Ltd",
+          "detail": "Lembaga baru: Shanghai, China"
+        },
+        {
+          "type": "added",
+          "no": 115,
+          "nama": "Shenzhen One Gate Halal Centre",
+          "detail": "Lembaga baru: Shenzhen City, China"
+        },
+        {
+          "type": "added",
+          "no": 116,
+          "nama": "SIILHALAL - Islamic Inspection Service",
+          "detail": "Lembaga baru: Chapecó, Brazil"
+        },
+        {
+          "type": "added",
+          "no": 117,
+          "nama": "South African National Halaal Authority (SANHA)",
+          "detail": "Lembaga baru: Durban, South Africa"
+        },
+        {
+          "type": "added",
+          "no": 118,
+          "nama": "SUPREME ISLAMIC COUNCIL OF HALAL MEAT IN AUSTRALIA INC. (SICHMA)",
+          "detail": "Lembaga baru: Sydney, NSW, Australia"
+        },
+        {
+          "type": "added",
+          "no": 119,
+          "nama": "Taiwan Halal Integrity Development Association (THIDA)",
+          "detail": "Lembaga baru: Taipei, Taiwan"
+        },
+        {
+          "type": "added",
+          "no": 120,
+          "nama": "The Central Islamic Council of Thailand (CICOT)",
+          "detail": "Lembaga baru: Bangkok, Thailand"
+        },
+        {
+          "type": "added",
+          "no": 121,
+          "nama": "THE FEDERATION OF ISLAMIC ASSOCIATIONS OF NEW ZEALAND (FIANZ)",
+          "detail": "Lembaga baru: WELLINGTON, New Zealand"
+        },
+        {
+          "type": "added",
+          "no": 122,
+          "nama": "Total Quality Halal Correct Certification (TQHCC)",
+          "detail": "Lembaga baru: Leiden, Netherlands"
+        },
+        {
+          "type": "added",
+          "no": 123,
+          "nama": "Uruguay Islamic Center (UIC)",
+          "detail": "Lembaga baru: Montevideo, Uruguay"
+        },
+        {
+          "type": "added",
+          "no": 124,
+          "nama": "Western Australia Halal Authority",
+          "detail": "Lembaga baru: Maddington, WA 6109, Australia"
+        },
+        {
+          "type": "added",
+          "no": 125,
+          "nama": "WHAD ITALIA -italian halal certification center",
+          "detail": "Lembaga baru: verona, Italy"
+        },
+        {
+          "type": "added",
+          "no": 126,
+          "nama": "World Halal Authority (WHA)",
+          "detail": "Lembaga baru: MILAN, Italy"
+        },
+        {
+          "type": "added",
+          "no": 127,
+          "nama": "World Halal Trust",
+          "detail": "Lembaga baru: Vilnius, Lithuania"
+        }
+      ]
+    },
     {
       "checked_at": "2026-12-27T02:17:25.062Z",
       "checked_at_wib": "2026-12-27 09:17 WIB",
@@ -1788,15 +2560,6 @@
     {
       "checked_at": "2026-11-29T03:31:01.328Z",
       "checked_at_wib": "2026-11-29 10:30 WIB",
-      "total": 127,
-      "added": 0,
-      "removed": 0,
-      "changed": 0,
-      "changes": []
-    },
-    {
-      "checked_at": "2026-11-28T04:34:15.487Z",
-      "checked_at_wib": "2026-11-28 11:34 WIB",
       "total": 127,
       "added": 0,
       "removed": 0,

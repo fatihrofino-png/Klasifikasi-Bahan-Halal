@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T02:17:27.560Z",
-  "updated_at_wib": "2026-12-27 09:17 WIB",
+  "updated_at": "2026-12-28T02:42:01.307Z",
+  "updated_at_wib": "2026-12-28 09:41 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Inilah 5 Rahasia Muslim Traveller Jelajah Dunia Tanpa Khawatir",
+      "url": "https://halalmui.org/5-rahasia-muslim-traveller-jelajah-dunia-tanpa-khawatir/",
+      "date": "2026-12-28",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Oleh: Naomi Carissa Intaqta, Auditor LPPOM Musim liburan akhir tahun telah tiba. Perjalanan ke luar negeri kini semakin mudah, tetapi menemukan produk halal tidak selalu sesederhana yang dibayangkan. Mulai dari beragam label halal, perbedaan standar sertifikasi, hingga keterbatas"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Tak Sekadar Label, Sertifikasi Halal Jadi Senjata UMKM Naik Kelas",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Di tengah budaya viral dan dorongan untuk selalu mengikuti tren, generasi muda perlu punya pegangan agar tidak kehilangan arah. Koh Dennis Lim mengingatkan bahwa halal bukan sekadar urusan makanan dan minuman, melainkan prinsip yang semestinya hadir dalam pilihan, perilaku, hingg"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Riset LPPOM di Bangkok Ungkap Potensi Label Halal sebagai Strategi Brand Positioning",
-      "url": "https://halalmui.org/riset-lppom-bangkok-label-halal-brand-positioning/",
-      "date": "2026-12-09",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Label halal berpotensi menjadi bagian dari strategi pemasaran dan pembentukan merek. Riset LPPOM di IHSATEC 2026, Bangkok, menunjukkan bahwa label halal menjadi pertimbangan utama rumah tangga, sementara kepercayaan konsumen mendorong pelaku usaha mengajukan pemeriksaan halal. BA"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
