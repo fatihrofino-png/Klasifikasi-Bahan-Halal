@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T04:34:27.148Z",
-  "updated_at_wib": "2026-12-29 11:34 WIB",
+  "updated_at": "2026-12-30T03:16:11.991Z",
+  "updated_at_wib": "2026-12-30 10:16 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Cara Menyusun Jadwal Kalibrasi Alat untuk 2027",
+      "url": "https://halalmui.org/jadwal-kalibrasi-alat-untuk-2027/",
+      "date": "2026-12-30",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Perencanaan jadwal kalibrasi sejak awal tahun membantu perusahaan menjaga keakuratan alat ukur tanpa mengganggu aktivitas produksi. Dengan mempertimbangkan tingkat risiko, riwayat kalibrasi, dan kebutuhan operasional, jadwal kalibrasi 2027 dapat disusun lebih efektif dan terukur."
+    },
     {
       "source": "LPPOM MUI",
       "title": "Menu Vegetarian dan Vegan: Apakah Otomatis Halal?",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Direktori Halal",
       "summary": ""
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "Dari Meja Kerja, LPPOM Bangun Budaya Ramah Lingkungan",
-      "url": "https://halalmui.org/lppom-bangun-budaya-kerja-ramah-lingkungan/",
-      "date": "2026-12-11",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Artikel & Berita Halal",
-      "summary": "Melalui kampanye Small Action, Big Impact, LPPOM mendorong budaya kerja ramah lingkungan melalui kebiasaan sederhana, seperti hemat energi, memilah sampah, dan bersepeda ke kantor. Inisiatif ini diperkuat melalui kolaborasi dengan REKAM Nusantara untuk menghadirkan dampak nyata b"
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."

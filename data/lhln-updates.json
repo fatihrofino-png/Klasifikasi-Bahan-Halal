@@ -1,25 +1,21 @@
 {
-  "checked_at": "2026-12-29T04:34:23.969Z",
-  "checked_at_wib": "2026-12-29 11:34 WIB",
+  "checked_at": "2026-12-30T03:16:09.060Z",
+  "checked_at_wib": "2026-12-30 10:16 WIB",
   "total": 127,
-  "added": 1,
-  "removed": 1,
+  "added": 0,
+  "removed": 0,
   "changed": 0,
-  "changes": [
-    {
-      "type": "added",
-      "no": 127,
-      "nama": "World halal trust certification, UAB",
-      "detail": "Lembaga baru: Vilnius, Lithuania"
-    },
-    {
-      "type": "removed",
-      "no": 127,
-      "nama": "World Halal Trust",
-      "detail": "Tidak lagi tercantum di direktori BPJPH"
-    }
-  ],
+  "changes": [],
   "history": [
+    {
+      "checked_at": "2026-12-30T03:16:09.060Z",
+      "checked_at_wib": "2026-12-30 10:16 WIB",
+      "total": 127,
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "changes": []
+    },
     {
       "checked_at": "2026-12-29T04:34:23.969Z",
       "checked_at_wib": "2026-12-29 11:34 WIB",
@@ -1814,15 +1810,6 @@
     {
       "checked_at": "2026-12-01T11:32:12.081Z",
       "checked_at_wib": "2026-12-01 18:32 WIB",
-      "total": 127,
-      "added": 0,
-      "removed": 0,
-      "changed": 0,
-      "changes": []
-    },
-    {
-      "checked_at": "2026-11-30T03:58:14.767Z",
-      "checked_at_wib": "2026-11-30 10:58 WIB",
       "total": 127,
       "added": 0,
       "removed": 0,
