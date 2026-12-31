@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T03:16:11.991Z",
-  "updated_at_wib": "2026-12-30 10:16 WIB",
+  "updated_at": "2026-12-31T03:27:02.192Z",
+  "updated_at_wib": "2026-12-31 10:26 WIB",
   "total": 10,
   "sources": {
     "bpjph": {
@@ -13,6 +13,16 @@
     }
   },
   "items": [
+    {
+      "source": "LPPOM MUI",
+      "title": "Sehat adalah Ibadah: Merawat Tubuh, Menjaga Amanah",
+      "url": "https://halalmui.org/sehat-adalah-ibadah-merawat-tubuh-menjaga-amanah/",
+      "date": "2026-12-31",
+      "date_label": null,
+      "date_exact": true,
+      "category": "Artikel & Berita Halal",
+      "summary": "Bukan sekadar bebas dari penyakit, sehat merupakan bagian dari amanah. Bagi seorang Muslim, menjaga tubuh, memilih yang halalan thayyiban, aktif bergerak, dan merawat kesehatan mental merupakan bentuk syukur agar tetap kuat beribadah, berkarya, dan memberi manfaat. Merawat dengan"
+    },
     {
       "source": "LPPOM MUI",
       "title": "Cara Menyusun Jadwal Kalibrasi Alat untuk 2027",
@@ -102,16 +112,6 @@
       "date_exact": true,
       "category": "Artikel & Berita Halal",
       "summary": "Laboratorium LPPOM MUI terus memperkuat kompetensi pengujian halal melalui partisipasi dalam pelatihan internasional COMSTECH–SMIIC. Kegiatan ini menjadi upaya meningkatkan kapasitas teknis, memperdalam pemahaman standar OIC/SMIIC, serta mengembangkan penguasaan teknologi penguji"
-    },
-    {
-      "source": "LPPOM MUI",
-      "title": "LPPOM Halal Directory 2026",
-      "url": "https://halalmui.org/lppom-halal-directory-2026/",
-      "date": "2026-12-11",
-      "date_label": null,
-      "date_exact": true,
-      "category": "Direktori Halal",
-      "summary": ""
     }
   ],
   "note": "Tanggal berita BPJPH diperkirakan dari label relatif di situs sumber (mis. '3 hari yang lalu'); tanggal LPPOM MUI absolut dari WordPress REST API."
